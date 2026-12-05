@@ -1,4 +1,11 @@
-# restaurant-resa
+# Demande QA Playwright — demo (Le Zinc)
+
+> Projet de **simulation** : réponse à une demande de tests sur une petite app Flask.  
+> Détail et honnêteté portfolio → **[SIMULATION.md](SIMULATION.md)**.
+
+---
+
+## App (côté dev Marie)
 
 Petite app Flask interne : réserver une table au restaurant **Le Zinc**.
 
