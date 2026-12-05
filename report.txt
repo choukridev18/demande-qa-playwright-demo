@@ -1,0 +1,49 @@
+=== Rapport de tests ===
+
+site: Le Zinc
+
+QA : choukri
+
+date : 05/12/2026
+
+contexte: Repos cloné du site "Le zinc", URL = "http://127.0.0.1:5002/"
+
+environnement local: venv python
+outils de tests: Playwright, Pytest
+
+==========================================================
+
+Résultat : smoke et parcours demandé OK
+tests automatisés = 13 passed, fichier "test_booking.py"
+
+==========================================================
+scénario de tests:
+
+"réservation avec informations valides" = OK
+
+"la page d'acceuil affiche le formulaire" = OK (test DOC.md)
+
+"une reservation valide mène a la page confirmé avec le bon nom" = OK (test DOC.md)
+
+"un message d erreur apparait si le nom est vide" = OK (test DOC.md)
+
+"vérification du nombres de convives 1-8" = OK (parametré :8 éxecutions)(test DOC.md)
+
+"cliquer sur Nouvelle réservation dirige vers page d acceuil" = OK
+
+==========================================================
+
+structure livrée:
+fichier -> conftest.py , booking.py, confirmed.py,  test_booking.py
+
+==========================================================
+lancement de tests:
+serveur Flask 
+commande depuis racine dans terminal  "pytest tests/test_booking.py -q"
+ 
+==========================================================
+
+avis = livrable , OK pour mise en prod
+
+Merci,
+Choukri
